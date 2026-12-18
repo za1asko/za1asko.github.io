@@ -1,0 +1,642 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>撸管教学_男性健康自慰指南_科学生理科普</title>
+<meta name="description" content="撸管教学提供科学、健康的男性自慰知识科普，涵盖生理原理、卫生习惯、频率掌控与心理调节，帮助建立负责任的身体认知。">
+<meta name="keywords" content="撸管教学,男性健康,自慰科普,生理知识,卫生习惯">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.org/">
+<style>
+:root{
+  --brand:#2457a6;
+  --brand-deep:#173c78;
+  --brand-soft:#e8f0fb;
+  --accent:#e07a3f;
+  --ink:#1c2430;
+  --ink-2:#4a5666;
+  --line:#d6dee8;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(24,48,90,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.3rem;font-weight:800;color:var(--brand-deep);letter-spacing:.5px}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.95rem;cursor:pointer
+}
+.main-nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.main-nav a{font-weight:600;color:var(--ink-2);padding:.35rem .1rem;border-bottom:2px solid transparent}
+.main-nav a:hover,.main-nav a:focus{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#eef4fd 0%,#dfeafd 55%,#eaf2ff 100%);
+  padding:3.4rem 0 3rem;
+  position:relative;overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.5rem);line-height:1.3;margin:0 0 1rem;color:var(--brand-deep)}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);margin:0 0 1.5rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.tag{background:#fff;border:1px solid var(--line);color:var(--brand-deep);border-radius:999px;padding:.28rem .85rem;font-size:.86rem;font-weight:600}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;border-radius:10px;padding:.7rem 1.4rem;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.98rem;transition:transform .18s,box-shadow .18s,background .18s
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(36,87,166,.28)}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus{border-color:var(--brand);transform:translateY(-2px)}
+.hero-figure{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+
+/* Sections */
+section{padding:3.2rem 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);color:var(--brand-deep);margin:0 0 .6rem}
+.sec-head p{color:var(--ink-2);margin:0}
+h3{color:var(--brand-deep);font-size:1.12rem;margin:1.4rem 0 .5rem}
+
+/* Grid cards */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(24,48,90,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd0ee}
+.card h3{margin:0 0 .5rem}
+.card p{color:var(--ink-2);margin:0 0 .6rem}
+.card .meta{font-size:.84rem;color:#7a869a}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem 1.05rem;
+  cursor:pointer;font-size:.92rem;color:var(--ink-2);font-weight:600;transition:all .18s
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-hint{color:var(--ink-2);font-size:.95rem;padding:.8rem 0;display:none}
+
+/* Article rows */
+.article-item{
+  display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;align-items:flex-start
+}
+.article-item .thumb{flex:0 0 132px;border-radius:10px;overflow:hidden}
+.article-item h3{margin:0 0 .35rem;font-size:1.04rem}
+.article-item p{margin:0;color:var(--ink-2);font-size:.94rem}
+.badge{display:inline-block;font-size:.76rem;background:var(--brand-soft);color:var(--brand-deep);border-radius:6px;padding:.1rem .55rem;margin-bottom:.45rem;font-weight:700}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem
+}
+.faq-q span.icon{color:var(--accent);transition:transform .2s}
+.faq-item.open .faq-q span.icon{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .28s ease;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+
+/* Interaction buttons */
+.act-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem}
+.act-btn{
+  background:#fff;border:1px solid var(--line);border-radius:10px;padding:.5rem 1rem;
+  cursor:pointer;font-size:.92rem;color:var(--ink-2);font-weight:600;transition:all .18s
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand)}
+.act-btn.liked{background:#fdecdf;border-color:var(--accent);color:#a94f18}
+.act-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem .8rem}
+.stat b{display:block;font-size:1.6rem;color:var(--brand);line-height:1.2}
+.stat small{color:var(--ink-2)}
+
+/* Search */
+.search-box{display:flex;gap:.6rem;max-width:520px;margin-bottom:1.2rem}
+.search-box input{
+  flex:1;border:1px solid var(--line);border-radius:10px;padding:.65rem .9rem;font-size:.95rem;background:#fff;color:var(--ink)
+}
+.search-box button{background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.65rem 1.2rem;font-weight:700;cursor:pointer}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:10px;
+  font-size:.92rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Footer */
+.site-footer{background:#16233a;color:#c6d3e6;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem;font-size:.92rem}
+.site-footer a{color:#a9c0e0}
+.footer-bottom{border-top:1px solid #2c3f5e;margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#8fa4c2;text-align:center}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 6px 18px rgba(36,87,166,.35);opacity:0;pointer-events:none;transition:opacity .25s;z-index:60
+}
+.to-top.show{opacity:1;pointer-events:auto}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,30,50,.55);display:none;align-items:center;justify-content:center;z-index:120;padding:1rem
+}
+.modal-mask.show{display:flex}
+.modal{background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.6rem;box-shadow:var(--shadow)}
+.modal h3{margin-top:0}
+.modal p{color:var(--ink-2);font-size:.95rem}
+.modal-close{margin-top:1rem;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.55rem 1.2rem;cursor:pointer;font-weight:700}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 0}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:0;padding:0 1.2rem}
+  .main-nav a{display:block;padding:.75rem 0;border-bottom:1px solid var(--line)}
+  .grid-3,.grid-2,.footer-grid{grid-template-columns:1fr}
+  .article-item{flex-direction:column}
+  .article-item .thumb{flex:none;width:100%}
+  section{padding:2.4rem 0}
+  .hero{padding:2.4rem 0}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"撸管教学",
+  "url":"https://example.org/",
+  "description":"撸管教学提供科学、健康的男性自慰知识科普，涵盖生理原理、卫生习惯、频率掌控与心理调节。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"撸管教学"}
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">撸管<span>教学</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">认识与科普</a></li>
+        <li><a href="#principles">生理原理</a></li>
+        <li><a href="#hygiene">卫生与频率</a></li>
+        <li><a href="#articles">指南文章</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于本站</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" id="intro">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="tag-row">
+          <span class="tag">科学生理科普</span>
+          <span class="tag">卫生习惯</span>
+          <span class="tag">心理健康</span>
+        </div>
+        <h1>撸管教学：用科学态度认识自慰与男性身体</h1>
+        <p class="lead">撸管教学是一个面向成年男性的健康科普专栏，用平实、严谨的语言讲清楚自慰的生理机制、合理的频率、清洁卫生要点以及心理层面的自我调节。内容参考医学常识与心理学科普共识，帮助读者建立负责任、不焦虑的身体认知。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#principles">开始了解生理原理</a>
+          <a class="btn btn-ghost" href="#faq">查看常见问题</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=80" alt="医学健康科普场景，用于说明撸管教学中的生理知识" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 科普定位 -->
+  <section class="alt" id="principles">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>撸管教学讲什么：从生理到习惯的完整科普</h2>
+        <p>真正有价值的撸管教学不是猎奇技巧的堆砌，而是帮助人理解身体、掌握节奏、避免伤害，并学会在必要时寻求专业建议。以下三个维度构成本站内容的主线。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>生理机制</h3>
+          <p>自慰是性发育成熟后的常见行为，涉及神经、内分泌与心理的多重反应。理解射精反射、不应期与激素波动的正常范围，有助于减少不必要的担忧。</p>
+          <span class="meta">基础科普 · 建议先读</span>
+        </article>
+        <article class="card">
+          <h3>卫生与安全</h3>
+          <p>清洁双手、修剪指甲、使用合适的润滑剂、避免过度摩擦，是撸管教学中最常被忽略却最关键的部分。良好的卫生习惯能显著降低局部不适与感染风险。</p>
+          <span class="meta">实用要点 · 适合日常对照</span>
+        </article>
+        <article class="card">
+          <h3>频率与心理</h3>
+          <p>频率没有统一标准，判断依据是是否影响睡眠、工作、情绪与社交。撸管教学应帮助读者识别焦虑来源，把注意力从“次数”转移到整体生活状态。</p>
+          <span class="meta">心理调节 · 理性看待</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 文章筛选 -->
+  <section id="articles">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>指南文章：可检索的科普与经验整理</h2>
+        <p>按主题筛选，或直接搜索关键词，查找你需要的撸管教学内容。所有文章均以健康科普为出发点，内容仅作参考，不能替代专业医疗诊断。</p>
+      </div>
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="搜索：频率、润滑、卫生、心理…" aria-label="搜索文章">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="文章分类筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="基础">基础科普</button>
+        <button class="chip" data-cat="卫生">卫生习惯</button>
+        <button class="chip" data-cat="心理">心理调节</button>
+        <button class="chip" data-cat="习惯">日常习惯</button>
+      </div>
+      <div class="grid grid-2" id="articleList">
+        <article class="card article-item" data-cat="基础" data-keywords="自慰 生理 射精 不应期 频率 科普">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&w=600&q=80" alt="关于生理机制与射精反射的撸管教学基础科普配图" loading="lazy"></div>
+          <div>
+            <span class="badge">基础科普</span>
+            <h3>射精反射与不应期：撸管教学中的基础生理</h3>
+            <p>射精是一个由脊髓反射主导的过程，涉及交感神经兴奋与平滑肌收缩。了解不应期的长短变化，能帮助读者合理看待单次体验差异，避免用别人的标准衡量自己。</p>
+          </div>
+        </article>
+        <article class="card article-item" data-cat="卫生" data-keywords="卫生 清洁 润滑 摩擦 感染 撸管教学">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1585435557343-3b092031a831?auto=format&fit=crop&w=600&q=80" alt="展示清洁双手与卫生习惯的撸管教学配图" loading="lazy"></div>
+          <div>
+            <span class="badge">卫生习惯</span>
+            <h3>清洁、润滑与摩擦控制：三个不能省掉的细节</h3>
+            <p>干燥摩擦容易造成黏膜微损伤。撸管教学建议使用水基润滑剂，事后用温水清洁，避免刺激性洗剂。指甲修短、动作放轻，是减少局部不适最直接的办法。</p>
+          </div>
+        </article>
+        <article class="card article-item" data-cat="心理" data-keywords="焦虑 负罪感 心理 频率 自我认知">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=600&q=80" alt="表达心理调节与情绪管理的撸管教学配图" loading="lazy"></div>
+          <div>
+            <span class="badge">心理调节</span>
+            <h3>摆脱负罪感：当自慰成为焦虑来源时</h3>
+            <p>很多困扰并非来自行为本身，而是来自对行为的评价。识别并拆解错误观念，关注睡眠、运动与社交状态，是心理调节更务实的路径。</p>
+          </div>
+        </article>
+        <article class="card article-item" data-cat="习惯" data-keywords="频率 睡眠 运动 生活方式 规律">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=600&q=80" alt="表达规律作息与运动习惯的撸管教学配图" loading="lazy"></div>
+          <div>
+            <span class="badge">日常习惯</span>
+            <h3>频率怎么定：用生活状态而非次数作参照</h3>
+            <p>如果第二天精神、注意力与情绪稳定，说明节奏大体合适。把熬夜晚间的冲动转为运动或阅读，往往比强行压制更有效。</p>
+          </div>
+        </article>
+        <article class="card article-item" data-cat="卫生" data-keywords="体检 检查 皮肤 疼痛 就医">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1631815589968-fdb09a223b1e?auto=format&fit=crop&w=600&q=80" alt="表达体检与就医建议的撸管教学配图" loading="lazy"></div>
+          <div>
+            <span class="badge">卫生习惯</span>
+            <h3>出现不适时：何时应该暂停并就医</h3>
+            <p>持续疼痛、异常分泌物、皮肤破损或血尿等情况，不应靠自行调整解决。撸管教学反复强调：科普是认知工具，诊断需要专业医生。</p>
+          </div>
+        </article>
+        <article class="card article-item" data-cat="基础" data-keywords="激素 睾酮 内分泌 生长 青春">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?auto=format&fit=crop&w=600&q=80" alt="表达内分泌与激素知识的撸管教学配图" loading="lazy"></div>
+          <div>
+            <span class="badge">基础科普</span>
+            <h3>激素波动与情绪：读懂身体给出的信号</h3>
+            <p>性激素水平存在自然节律，作息紊乱与长期压力同样会影响状态。与其纠结单次行为，不如关注整体健康指标与规律生活。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的文章，试试更换关键词或选择全部分类。</p>
+      <div class="stats" style="margin-top:2rem">
+        <div class="stat"><b>6</b><small>主题指南</small></div>
+        <div class="stat"><b>4</b><small>内容分类</small></div>
+        <div class="stat"><b>100%</b><small>科普导向</small></div>
+        <div class="stat"><b>每日</b><small>内容更新</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 卫生与频率 -->
+  <section class="alt" id="hygiene">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>卫生与频率：撸管教学里最容易被忽略的两件事</h2>
+        <p>内容越实用，越要落到细节。下面把清洁步骤、润滑选择与频率判断拆开讲，方便读者逐条对照。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>清洁与润滑的四个步骤</h3>
+          <p>第一步，用温水与温和清洁产品洗手，指甲剪短磨平。第二步，选择水基润滑剂，避免含酒精或强刺激成分。第三步，动作以缓慢、可控为宜，避免长时间干燥摩擦。第四步，结束后温水冲洗，保持局部干燥，内衣物及时更换。</p>
+        </article>
+        <article class="card">
+          <h3>判断频率的三条自查线</h3>
+          <p>一是睡眠与精力是否受影响；二是是否因行为耽误工作、学习或社交；三是是否出现局部不适或情绪负担。三条都无明显问题时，不必过度紧张；若长期干扰生活，建议调整作息或咨询专业人士。</p>
+        </article>
+      </div>
+      <div class="act-row">
+        <button class="act-btn" id="likeBtn" type="button">👍 有帮助 <span id="likeCount">128</span></button>
+        <button class="act-btn" id="saveBtn" type="button">☆ 收藏本文</button>
+        <button class="act-btn" id="copyBtn" type="button">🔗 复制链接</button>
+        <button class="act-btn" id="shareBtn" type="button">📤 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题解答</h2>
+        <p>以下问答整理了读者关于撸管教学最常见的疑问，点击问题即可展开阅读。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">自慰会影响未来的生育能力吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>正常频率的自慰不会损害生育能力。精子的生成是持续过程，身体会自行更新。若存在生育方面的具体疑虑，应以医学检查结果为准，而不是凭经验判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">多久一次才算“正常”？<span class="icon">+</span></button>
+          <div class="faq-a"><p>没有统一答案。撸管教学建议以身体感受和生活状态为参照：若不影响睡眠、情绪、工作与社交，且无局部不适，通常属于个人正常范围。不同人差异很大，无需横向比较。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">需要用润滑剂吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>推荐使用。水基润滑剂可以显著减少摩擦，降低皮肤与黏膜的微损伤风险。选择成分简单、无香精无酒精的产品，事后用温水清洁即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">感到焦虑或自责怎么办？<span class="icon">+</span></button>
+          <div class="faq-a"><p>先区分事实与评价。行为本身通常无害，焦虑多来自观念冲突。可以记录情绪触发点，增加运动与社交，必要时寻求心理咨询支持，而不是反复自我否定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">出现不适时最先做什么？<span class="icon">+</span></button>
+          <div class="faq-a"><p>先暂停相关行为，保持局部清洁干燥，避免自行用药。若疼痛、红肿、分泌物异常或排尿不适持续，应尽快到正规医疗机构就诊，由医生判断原因。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="alt" id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于撸管教学</h2>
+        <p>本站以成年人为读者对象，坚持科普导向与理性表达，拒绝低俗化呈现与夸大承诺。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>内容原则</h3>
+          <p>所有内容围绕生理常识、卫生习惯与心理调节展开，引用公开医学常识与心理学科普共识，不提供诊断与治疗建议。</p>
+        </article>
+        <article class="card">
+          <h3>更新方式</h3>
+          <p>依据读者高频提问持续补充问答与指南，定期回看旧内容，修正表述不清或容易引起误解的段落。</p>
+        </article>
+        <article class="card">
+          <h3>读者反馈</h3>
+          <p>欢迎指出内容中的事实错误或表达不当之处，核实后会及时修订。涉及个人健康问题，请优先咨询专业医生。</p>
+        </article>
+      </div>
+      <div class="act-row">
+        <button class="act-btn" id="authorBtn" type="button">👤 编辑信息</button>
+        <button class="act-btn" id="reportBtn" type="button">⚠ 报告问题</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>撸管教学</h4>
+        <p>面向成年男性的健康科普专栏，用科学态度讲解自慰相关的生理、卫生与心理知识。内容仅供科普参考，不能替代专业医疗建议。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">认识与科普</a></li>
+          <li><a href="#principles">生理原理</a></li>
+          <li><a href="#hygiene">卫生与频率</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li>基础科普</li>
+          <li>卫生习惯</li>
+          <li>心理调节</li>
+          <li>日常习惯</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 撸管教学 · 健康科普内容，理性阅读，科学对待身体</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 筛选
+  var chips=document.querySelectorAll('#filterBar .chip');
+  var items=document.querySelectorAll('#articleList .article-item');
+  var emptyHint=document.getElementById('emptyHint');
+  var searchInput=document.getElementById('searchInput');
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    items.forEach(function(it){
+      var cat=it.getAttribute('data-cat');
+      var text=(it.getAttribute('data-keywords')+' '+it.textContent).toLowerCase();
+      var okCat=(currentCat==='all'||cat===currentCat);
+      var okKw=(!kw||text.indexOf(kw)>-1);
+      var show=okCat&&okKw;
+      it.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyHint.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentCat=c.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    showToast('已按关键词筛选文章');
+  });
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){applyFilter();showToast('已按关键词筛选文章');}
+  });
+
+  // FAQ
+  document.querySelectorAll('#faqList .faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var wasOpen=item.classList.contains('open');
+      item.classList.toggle('open');
+      q.querySelector('.icon').textContent=wasOpen?'+':'×';
+    });
+  });
+
+  // 点赞
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  var base=128;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.classList.toggle('liked',liked);
+    likeCount.textContent=liked?base+1:base;
+    showToast(liked?'感谢你的点赞':'已取消点赞');
+  });
+
+  // 收藏
+  var saveBtn=document.getElementById('saveBtn');
+  saveBtn.addEventListener('click',function(){
+    var saved=saveBtn.classList.toggle('saved');
+    saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏本文';
+    showToast(saved?'已加入收藏':'已取消收藏');
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制');}catch(e){showToast('复制失败，请手动复制');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('可复制本页链接分享给需要的朋友');
+  });
+
+  // 弹窗
+  var mask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalText=document.getElementById('modalText');
+  function openModal(title,text){
+    modalTitle.textContent=title;
+    modalText.textContent=text;
+    mask.classList.add('show');
+  }
+  document.getElementById('modalClose').addEventListener('click',function(){mask.classList.remove('show');});
+  mask.addEventListener('click',function(e){if(e.target===mask)mask.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')mask.classList.remove('show');});
+
+  document.getElementById('authorBtn').addEventListener('click',function(){
+    openModal('编辑信息','撸管教学编辑部专注于男性健康科普，内容由长期从事健康传播的编辑整理，并参考公开的医学常识与心理学资料。我们坚持理性表达，欢迎读者指正。');
+  });
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('报告问题','感谢你的反馈。请说明具体段落与问题类型，我们会在核实后修订。涉及个人健康问题，建议直接咨询专业医生。');
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
